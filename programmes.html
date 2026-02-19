@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="bootstrap.min.css">
+    <title>programme</title>
+    <style>
+        body {
+    margin: 0;       
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color: white;
+    text-align: center;
+}
+
+nav {
+    background: #2c5364;
+    padding: 10px 24px;
+}
+.nav-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.logo-badge {
+    background: #5990d8;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 50;
+}
+.blue{
+    color: #88afe7;
+    font-size: 11px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.logo-text h2 {
+    color: white;
+    font-size: 18px;
+    margin: 0;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: #2a312c;
+}
+ .formation, .ateliers, .evenements{
+      background: rgba(255,255,255,0.1);
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 20px;
+    width: 50%;       
+    margin-left: auto; 
+    margin-right: auto;
+    box-shadow: 5px 2px 10px blueviolet;
+ }
+ .vert{
+    color:green;
+}
+.jaune{
+    color:yellow;
+}
+.rouge{
+    color:red;
+}
+footer{
+    margin-top:auto;
+    background: #0f2027;
+    padding: 5px;
+    border-radius:20px;
+    gap:14px;
+    
+  }
+  footer p{
+    font-size:15px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-top:1px ;
+    margin-bottom: 1px;
+  }
+    </style>
+</head>
+<body>
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Link</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Dropdown
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+        <nav>
+        <div class="nav-inner">
+        <a href="#" class="logo">
+        <div class="logo-badge">MIA</div>
+        <div class="logo-text">
+           <h2>MIA-<span class="vert">2</span><span class="rouge">3</span><span class="jaune">7</span></h2>
+           <h2> <span class="blue">Maison de l'IA</span></h2>
+        </div>
+        </a>
+        <ul class="nav-links">
+        <li><a href="MIA.html">Accueil</a></li>
+        <li><a href="apropos.html">A propos</a></li>
+        <li> <a href="programmes.html">Programmes</a></li>
+        <li><a href="contact.html">Contacts</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+    <h1>Nos programmes</h1>
+    <div class=" formation">
+    <h2><span class="vert" >Notre Mission</span></h2>
+    <p>Apprenez les bases et les techniques avancees de l'intelligence artificielle</p>
+    </div>
+    <div class="ateliers">
+    <h2><span class="rouge">ATELIERS</span></h2>
+    <p> Des sessions pratiques pour appliquer l'IA sur des projets concrets</p>
+    </div>
+    <div class="evenements">
+    <h2><span class="jaune">EVENEMENTS</span></h2>
+    <p>Conferences,hachatons et rencontres autour de l'IA au Cameroun</p>
+    </div>
+    </div>
+    <footer>
+    <p>&copy;MIA-237- Maison de l'Intelligence Artificielle du Cameroun.</p>
+    <p>Tous Droits Reserves</p>
+</footer>
+</body>
+</html>
